@@ -1,23 +1,23 @@
 {
     "schema":  1,
-    "version":  "1.0.0",
-    "build":  100,
+    "version":  "1.0.1",
+    "build":  101,
     "min_supported_version":  "1.0.0",
     "min_supported_build":  100,
     "mandatory":  false,
-    "released_at":  "2026-12-05T15:03:43Z",
-    "notes_vi":  "Phát hành chính thức Fomik AI v1.0.0: Chỉnh sửa chân dung \u0026 màu sắc AI tăng tốc GPU DirectML, giao diện đầy đủ 16 ngôn ngữ, trình cài đặt web nhẹ FomikAI-Setup.exe, tự động cập nhật thông minh (Delta Auto-Update) kèm xác thực SHA-256 và tự khôi phục an toàn.",
-    "notes_en":  "Official Fomik AI v1.0.0 release: DirectML GPU-accelerated AI portrait retouching \u0026 color grading, complete 16-language UI, lightweight FomikAI-Setup.exe web installer, and delta auto-updater with SHA-256 verification and automatic rollback.",
+    "released_at":  "2026-12-05T20:17:45Z",
+    "notes_vi":  "Fomik AI v1.0.1: Sửa lỗi chức năng Tăng chiều cao AI (heighten) và Chân dài (lengthen) không áp dụng trên ảnh có nhận diện khuôn mặt ở cả Xem trước lẫn Xuất ảnh.",
+    "notes_en":  "Fomik AI v1.0.1: Fixed AI Heighten and Leg Lengthening not applying on photos with detected faces in both Preview and Export.",
     "launcher_url":  "https://github.com/tonggiang19g1/fomik-ai-releases/releases/latest/download/FomikAI-Setup.exe",
-    "launcher_sha256":  "5c7d3ba9ea1abf153a95e4e4678e8dfe1c9fc91ccae2861103b8bc20fddbc005",
+    "launcher_sha256":  "f75b0ffacdd5273c6c19ee757faddaa0df62a9ab4fbbc5a385245915ada4d857",
     "launcher_size":  572416,
     "components":  [
                        {
                            "id":  "app",
                            "kind":  "zip",
-                           "url":  "https://github.com/tonggiang19g1/fomik-ai-releases/releases/download/v1.0.0/fomik-app-1.0.0.zip",
-                           "size":  13342666,
-                           "sha256":  "cd7cfdc85c76703e9b130d3d672c530295b4f1dd8685edd01267becb1e6612a5",
+                           "url":  "https://github.com/tonggiang19g1/fomik-ai-releases/releases/download/v1.0.1/fomik-app-1.0.1.zip",
+                           "size":  13161665,
+                           "sha256":  "e8ea2d1e4e4ffe773d36b7e73cddef1f24b436e3e3106431e16b1f5a9598cded",
                            "owned_dirs":  [
 
                                           ],
@@ -27,17 +27,17 @@
                                                "FomikUpdater.exe"
                                            ],
                            "key_files":  {
-                                             "fomik_worker.exe":  "a1e07b9b635292e9ded82fbfdf5bd88798c98191e1988b4eb078b4fd7464991d",
-                                             "FomikAI.exe":  "936e9f038eb512d1acdebe8228859a6263172ce2500c4f8fb72fcf1d1dfda5d5",
-                                             "FomikUpdater.exe":  "ccb816797536a7e3f86336ae00e55bded0bf14ee8481b3cfaeb5369b8b1b97e0"
+                                             "fomik_worker.exe":  "8d64e16a2310b05094f5003b1eb29d5f50e1a3ec4643e2f6c4190a2ebbb43121",
+                                             "FomikAI.exe":  "bc36aad74a8976e4902ad2796e5e851c25e27c0432495a4fb2979d81a0b7bc75",
+                                             "FomikUpdater.exe":  "b41da65956321df3e27f63cafd58e4901cc1566b871ebc4ba786dca18bb5bb7c"
                                          }
                        },
                        {
                            "id":  "runtime",
                            "kind":  "zip",
-                           "url":  "https://github.com/tonggiang19g1/fomik-ai-releases/releases/download/v1.0.0/fomik-runtime-1.0.0.zip",
-                           "size":  86440413,
-                           "sha256":  "ebacbebde20476886993f0e35724c4cdebeeb2cd00ae16dd36b3622a6099a58b",
+                           "url":  "https://github.com/tonggiang19g1/fomik-ai-releases/releases/download/v1.0.1/fomik-runtime-1.0.1.zip",
+                           "size":  86466722,
+                           "sha256":  "a7ff5bbfca9040bf04f8b124e2111221a68a38ebb043e2ee6010448e2da87f4f",
                            "owned_dirs":  [
                                               "runtime"
                                           ],
@@ -45,13 +45,13 @@
 
                                            ],
                            "key_files":  {
-                                             "runtime/fomik_engine.dll":  "f0ebe08f9221e44aa94c98f66c4208fc068a10fc350017e39ca6b428106fced6"
+                                             "runtime/fomik_engine.dll":  "000c572e1e177f996613706b790db703eb878990b11514c8e1abe9170e102a18"
                                          }
                        },
                        {
                            "id":  "qt_base",
                            "kind":  "zip",
-                           "url":  "https://github.com/tonggiang19g1/fomik-ai-releases/releases/download/v1.0.0/fomik-qtbase-1.0.0.zip",
+                           "url":  "https://github.com/tonggiang19g1/fomik-ai-releases/releases/download/v1.0.1/fomik-qtbase-1.0.1.zip",
                            "size":  25750077,
                            "sha256":  "3b31b7ac3615d129d78fcbc8cb1ef150e02869d636d423971cd095862fa88dcf",
                            "owned_dirs":  [
@@ -102,9 +102,9 @@
                            "id":  "pack_r0",
                            "kind":  "raw",
                            "target":  "fmk_r0.bin",
-                           "url":  "https://github.com/tonggiang19g1/fomik-ai-releases/releases/download/v1.0.0/fmk_r0.bin",
+                           "url":  "https://github.com/tonggiang19g1/fomik-ai-releases/releases/download/v1.0.1/fmk_r0.bin",
                            "size":  373987458,
-                           "sha256":  "70d68fc405a32bdd34d0d10097cd2cc6b588040cd1ff45f8f6085faa39e047a2",
+                           "sha256":  "1c7f60a48649c9ec86fc0e108fba4809cd4b8c2b5ebafabed7b0bad9ce0764cd",
                            "owned_dirs":  [
 
                                           ],
@@ -117,7 +117,7 @@
                            "kind":  "split",
                            "target":  "fmk_r1.bin",
                            "size":  2794867316,
-                           "sha256":  "b4ba8bc69790737e58ff4ca24946ad7efb4fc0f76981e3de53ebdfd59ad88b60",
+                           "sha256":  "f315df1448f5bc8b60f862cbdca0d6eaa7e071a1900346229755da4bf2025ba8",
                            "owned_dirs":  [
 
                                           ],
@@ -127,15 +127,15 @@
                            "parts":  [
                                          {
                                              "name":  "fmk_r1.bin.part01",
-                                             "url":  "https://github.com/tonggiang19g1/fomik-ai-releases/releases/download/v1.0.0/fmk_r1.bin.part01",
+                                             "url":  "https://github.com/tonggiang19g1/fomik-ai-releases/releases/download/v1.0.1/fmk_r1.bin.part01",
                                              "size":  1468006400,
-                                             "sha256":  "c0e4078fbf966a7d982cb18b4a4be16a3a7fdeace0f1176d4d2bb1c973ca1fc3"
+                                             "sha256":  "d689a77316eaa5d21ec099b260abdc9049da6c5080edf8cb4e8e30bda560ef3c"
                                          },
                                          {
                                              "name":  "fmk_r1.bin.part02",
-                                             "url":  "https://github.com/tonggiang19g1/fomik-ai-releases/releases/download/v1.0.0/fmk_r1.bin.part02",
+                                             "url":  "https://github.com/tonggiang19g1/fomik-ai-releases/releases/download/v1.0.1/fmk_r1.bin.part02",
                                              "size":  1326860916,
-                                             "sha256":  "e737e0aadde16e897178b3b47b2ed053b9e95326dadaa9c5ae392cf897475d88"
+                                             "sha256":  "cafe4958cd90fa92526bd5ec5abe59735e3b8acc415de58026ff3f4a902ac72b"
                                          }
                                      ]
                        }
