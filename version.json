@@ -1,0 +1,143 @@
+{
+    "schema":  1,
+    "version":  "1.0.0",
+    "build":  100,
+    "min_supported_version":  "1.0.0",
+    "min_supported_build":  100,
+    "mandatory":  false,
+    "released_at":  "2026-12-05T15:03:43Z",
+    "notes_vi":  "Phát hành chính thức Fomik AI v1.0.0: Chỉnh sửa chân dung \u0026 màu sắc AI tăng tốc GPU DirectML, giao diện đầy đủ 16 ngôn ngữ, trình cài đặt web nhẹ FomikAI-Setup.exe, tự động cập nhật thông minh (Delta Auto-Update) kèm xác thực SHA-256 và tự khôi phục an toàn.",
+    "notes_en":  "Official Fomik AI v1.0.0 release: DirectML GPU-accelerated AI portrait retouching \u0026 color grading, complete 16-language UI, lightweight FomikAI-Setup.exe web installer, and delta auto-updater with SHA-256 verification and automatic rollback.",
+    "launcher_url":  "https://github.com/tonggiang19g1/fomik-ai-releases/releases/latest/download/FomikAI-Setup.exe",
+    "launcher_sha256":  "5c7d3ba9ea1abf153a95e4e4678e8dfe1c9fc91ccae2861103b8bc20fddbc005",
+    "launcher_size":  572416,
+    "components":  [
+                       {
+                           "id":  "app",
+                           "kind":  "zip",
+                           "url":  "https://github.com/tonggiang19g1/fomik-ai-releases/releases/download/v1.0.0/fomik-app-1.0.0.zip",
+                           "size":  13342666,
+                           "sha256":  "cd7cfdc85c76703e9b130d3d672c530295b4f1dd8685edd01267becb1e6612a5",
+                           "owned_dirs":  [
+
+                                          ],
+                           "owned_files":  [
+                                               "fomik_worker.exe",
+                                               "FomikAI.exe",
+                                               "FomikUpdater.exe"
+                                           ],
+                           "key_files":  {
+                                             "fomik_worker.exe":  "a1e07b9b635292e9ded82fbfdf5bd88798c98191e1988b4eb078b4fd7464991d",
+                                             "FomikAI.exe":  "936e9f038eb512d1acdebe8228859a6263172ce2500c4f8fb72fcf1d1dfda5d5",
+                                             "FomikUpdater.exe":  "ccb816797536a7e3f86336ae00e55bded0bf14ee8481b3cfaeb5369b8b1b97e0"
+                                         }
+                       },
+                       {
+                           "id":  "runtime",
+                           "kind":  "zip",
+                           "url":  "https://github.com/tonggiang19g1/fomik-ai-releases/releases/download/v1.0.0/fomik-runtime-1.0.0.zip",
+                           "size":  86440413,
+                           "sha256":  "ebacbebde20476886993f0e35724c4cdebeeb2cd00ae16dd36b3622a6099a58b",
+                           "owned_dirs":  [
+                                              "runtime"
+                                          ],
+                           "owned_files":  [
+
+                                           ],
+                           "key_files":  {
+                                             "runtime/fomik_engine.dll":  "f0ebe08f9221e44aa94c98f66c4208fc068a10fc350017e39ca6b428106fced6"
+                                         }
+                       },
+                       {
+                           "id":  "qt_base",
+                           "kind":  "zip",
+                           "url":  "https://github.com/tonggiang19g1/fomik-ai-releases/releases/download/v1.0.0/fomik-qtbase-1.0.0.zip",
+                           "size":  25750077,
+                           "sha256":  "3b31b7ac3615d129d78fcbc8cb1ef150e02869d636d423971cd095862fa88dcf",
+                           "owned_dirs":  [
+                                              "iconengines",
+                                              "imageformats",
+                                              "platforms",
+                                              "qml",
+                                              "sqldrivers"
+                                          ],
+                           "owned_files":  [
+                                               "concrt140.dll",
+                                               "dxcompiler.dll",
+                                               "dxil.dll",
+                                               "msvcp140.dll",
+                                               "msvcp140_1.dll",
+                                               "msvcp140_2.dll",
+                                               "msvcp140_atomic_wait.dll",
+                                               "Qt6Core.dll",
+                                               "Qt6Gui.dll",
+                                               "Qt6LabsFolderListModel.dll",
+                                               "Qt6Network.dll",
+                                               "Qt6OpenGL.dll",
+                                               "Qt6Qml.dll",
+                                               "Qt6QmlMeta.dll",
+                                               "Qt6QmlModels.dll",
+                                               "Qt6QmlWorkerScript.dll",
+                                               "Qt6Quick.dll",
+                                               "Qt6QuickControls2.dll",
+                                               "Qt6QuickControls2Basic.dll",
+                                               "Qt6QuickControls2BasicStyleImpl.dll",
+                                               "Qt6QuickControls2Impl.dll",
+                                               "Qt6QuickDialogs2.dll",
+                                               "Qt6QuickDialogs2QuickImpl.dll",
+                                               "Qt6QuickDialogs2Utils.dll",
+                                               "Qt6QuickEffects.dll",
+                                               "Qt6QuickLayouts.dll",
+                                               "Qt6QuickTemplates2.dll",
+                                               "Qt6Sql.dll",
+                                               "Qt6Svg.dll",
+                                               "vcruntime140.dll",
+                                               "vcruntime140_1.dll"
+                                           ],
+                           "key_files":  {
+                                             "Qt6Core.dll":  "0cc62e841959fb8f6d366ea116c6f6bbc273e30f0ef90d8aa2e4adeb81fd63f8"
+                                         }
+                       },
+                       {
+                           "id":  "pack_r0",
+                           "kind":  "raw",
+                           "target":  "fmk_r0.bin",
+                           "url":  "https://github.com/tonggiang19g1/fomik-ai-releases/releases/download/v1.0.0/fmk_r0.bin",
+                           "size":  373987458,
+                           "sha256":  "70d68fc405a32bdd34d0d10097cd2cc6b588040cd1ff45f8f6085faa39e047a2",
+                           "owned_dirs":  [
+
+                                          ],
+                           "owned_files":  [
+                                               "fmk_r0.bin"
+                                           ]
+                       },
+                       {
+                           "id":  "pack_r1",
+                           "kind":  "split",
+                           "target":  "fmk_r1.bin",
+                           "size":  2794867316,
+                           "sha256":  "b4ba8bc69790737e58ff4ca24946ad7efb4fc0f76981e3de53ebdfd59ad88b60",
+                           "owned_dirs":  [
+
+                                          ],
+                           "owned_files":  [
+                                               "fmk_r1.bin"
+                                           ],
+                           "parts":  [
+                                         {
+                                             "name":  "fmk_r1.bin.part01",
+                                             "url":  "https://github.com/tonggiang19g1/fomik-ai-releases/releases/download/v1.0.0/fmk_r1.bin.part01",
+                                             "size":  1468006400,
+                                             "sha256":  "c0e4078fbf966a7d982cb18b4a4be16a3a7fdeace0f1176d4d2bb1c973ca1fc3"
+                                         },
+                                         {
+                                             "name":  "fmk_r1.bin.part02",
+                                             "url":  "https://github.com/tonggiang19g1/fomik-ai-releases/releases/download/v1.0.0/fmk_r1.bin.part02",
+                                             "size":  1326860916,
+                                             "sha256":  "e737e0aadde16e897178b3b47b2ed053b9e95326dadaa9c5ae392cf897475d88"
+                                         }
+                                     ]
+                       }
+                   ]
+}
