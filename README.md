@@ -1,6 +1,5 @@
-# Fomik AI — Official Windows Releases
-
-Official binary distribution and auto-update manifest repository for **Fomik AI** on Windows (x64).
+# Fomik AI —  Windows Releases
+binary distribution and auto-update manifest repository for **Fomik AI** on Windows (x64).
 
 ## Download
 
