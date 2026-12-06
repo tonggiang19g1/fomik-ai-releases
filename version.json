@@ -1,23 +1,25 @@
 {
     "schema":  1,
-    "version":  "1.0.1",
-    "build":  101,
+    "version":  "1.0.2",
+    "build":  102,
     "min_supported_version":  "1.0.0",
     "min_supported_build":  100,
     "mandatory":  false,
-    "released_at":  "2026-12-05T20:17:45Z",
-    "notes_vi":  "Fomik AI v1.0.1: Sửa lỗi chức năng Tăng chiều cao AI (heighten) và Chân dài (lengthen) không áp dụng trên ảnh có nhận diện khuôn mặt ở cả Xem trước lẫn Xuất ảnh.",
-    "notes_en":  "Fomik AI v1.0.1: Fixed AI Heighten and Leg Lengthening not applying on photos with detected faces in both Preview and Export.",
+    "released_at":  "2026-12-06T11:48:19Z",
+    "notes_vi":  "• Bổ sung và hiển thị đầy đủ bộ sưu tập Trang điểm\n• Cải thiện giao diện thông tin tài khoản và gói sử dụng\n• Nâng cao độ mượt mà và ổn định khi sử dụng cũng như cập nhật ứng dụng",
+    "notes_en":  "• Restored full display of the Makeup collection\n• Improved account and plan information display\n• General stability improvements for everyday use and app updates",
     "launcher_url":  "https://github.com/tonggiang19g1/fomik-ai-releases/releases/latest/download/FomikAI-Setup.exe",
-    "launcher_sha256":  "f75b0ffacdd5273c6c19ee757faddaa0df62a9ab4fbbc5a385245915ada4d857",
-    "launcher_size":  572416,
+    "launcher_sha256":  "d1cf665174ca09f37f09dc69561617f64c9da11966f76f005d63e707e2299db8",
+    "launcher_size":  685568,
     "components":  [
                        {
                            "id":  "app",
                            "kind":  "zip",
-                           "url":  "https://github.com/tonggiang19g1/fomik-ai-releases/releases/download/v1.0.1/fomik-app-1.0.1.zip",
-                           "size":  13161665,
-                           "sha256":  "e8ea2d1e4e4ffe773d36b7e73cddef1f24b436e3e3106431e16b1f5a9598cded",
+                           "url":  "https://github.com/tonggiang19g1/fomik-ai-releases/releases/download/v1.0.2/fomik-app-1.0.2.zip",
+                           "size":  13601867,
+                           "extracted_size":  14205440,
+                           "sha256":  "58f9df35594d053540141b769e8f69798b3999b04c2b76247fc8ca2f1ce4dff2",
+                           "complete_key_files":  true,
                            "owned_dirs":  [
 
                                           ],
@@ -27,17 +29,19 @@
                                                "FomikUpdater.exe"
                                            ],
                            "key_files":  {
-                                             "fomik_worker.exe":  "8d64e16a2310b05094f5003b1eb29d5f50e1a3ec4643e2f6c4190a2ebbb43121",
-                                             "FomikAI.exe":  "bc36aad74a8976e4902ad2796e5e851c25e27c0432495a4fb2979d81a0b7bc75",
-                                             "FomikUpdater.exe":  "b41da65956321df3e27f63cafd58e4901cc1566b871ebc4ba786dca18bb5bb7c"
+                                             "fomik_worker.exe":  "bf69ef02df70b9dc6fdcb0f23e7f2980ace5c1704bbc5e744ac4a0cbbd4b32a9",
+                                             "FomikAI.exe":  "3fce49e42d81fed4580068e200d8304b80e904d5334c705c7251ecf01e38cb99",
+                                             "FomikUpdater.exe":  "b97814c41588b50a13c3db5d3e3dc962a4ba036fa93f39419a00f5b271b13388"
                                          }
                        },
                        {
                            "id":  "runtime",
                            "kind":  "zip",
-                           "url":  "https://github.com/tonggiang19g1/fomik-ai-releases/releases/download/v1.0.1/fomik-runtime-1.0.1.zip",
-                           "size":  86466722,
-                           "sha256":  "a7ff5bbfca9040bf04f8b124e2111221a68a38ebb043e2ee6010448e2da87f4f",
+                           "url":  "https://github.com/tonggiang19g1/fomik-ai-releases/releases/download/v1.0.2/fomik-runtime-1.0.2.zip",
+                           "size":  86370781,
+                           "extracted_size":  141261704,
+                           "sha256":  "3caa8c2134625c30bd5f8dcbacbfece14d1a0b7c07497e963d6964ab845d1979",
+                           "complete_key_files":  true,
                            "owned_dirs":  [
                                               "runtime"
                                           ],
@@ -45,15 +49,25 @@
 
                                            ],
                            "key_files":  {
-                                             "runtime/fomik_engine.dll":  "000c572e1e177f996613706b790db703eb878990b11514c8e1abe9170e102a18"
+                                             "runtime/dml/DirectML.dll":  "9c9e6d822561c6c41b90e6994b3e8857cf1d66dbfb1e0c4c799c7c89b4e92da1",
+                                             "runtime/dml/onnxruntime.dll":  "f5131591edac6b0a8090d0e329040a49319d7a689cb5b465235fbf7030fa8027",
+                                             "runtime/fomik_engine.dll":  "641b75df309be4f79d8e1474c486b3dff7fc5845dfe66dcaa9833ce4103439ed",
+                                             "runtime/libPVGImageCodec.dll":  "d8447d5fbf9c2f5143234df6e95a63727ea3eba68600403e2436cc4228c893f3",
+                                             "runtime/libPVGRaw.dll":  "f99c02570e74f164eaf38972d0732d9e6316337028258c1843ed5c699427ee27",
+                                             "runtime/mnn_shim.dll":  "e8dabd3eed014cebe2b33935c8015c03a5e3d8c28418dec94eb721bc6a80fc68",
+                                             "runtime/onnxruntime.dll":  "dec964ab1ee36cc9b0ae247d13b376627992fc57dec0454354017ab8fd84f1ea",
+                                             "runtime/onnxruntime_providers_shared.dll":  "a2b3a50956aa75a9879c8472bc7df4f7a8072bcd2db19a1b7d988e7688f293ef",
+                                             "runtime/vcomp140.dll":  "f96f3a14d88d8846f31f3ab38a490304ce7d6e4f70fae4304c63e59c7aea2d30"
                                          }
                        },
                        {
                            "id":  "qt_base",
                            "kind":  "zip",
-                           "url":  "https://github.com/tonggiang19g1/fomik-ai-releases/releases/download/v1.0.1/fomik-qtbase-1.0.1.zip",
-                           "size":  25750077,
-                           "sha256":  "3b31b7ac3615d129d78fcbc8cb1ef150e02869d636d423971cd095862fa88dcf",
+                           "url":  "https://github.com/tonggiang19g1/fomik-ai-releases/releases/download/v1.0.2/fomik-qtbase-1.0.2.zip",
+                           "size":  25743826,
+                           "extracted_size":  60716690,
+                           "sha256":  "f14c4756b9b65e92092113831cec9227e289fa5943cb71ae2561655ddf2d75ba",
+                           "complete_key_files":  true,
                            "owned_dirs":  [
                                               "iconengines",
                                               "imageformats",
@@ -95,16 +109,85 @@
                                                "vcruntime140_1.dll"
                                            ],
                            "key_files":  {
-                                             "Qt6Core.dll":  "0cc62e841959fb8f6d366ea116c6f6bbc273e30f0ef90d8aa2e4adeb81fd63f8"
+                                             "concrt140.dll":  "dc8ac070509476ba14c3a1fddaa4f073acda0b60fac93a762c1389c9485ca826",
+                                             "dxcompiler.dll":  "a5aa1d9a95bf9ea68eff4502eb687161464bb5a505e817782b7a770a2a312044",
+                                             "dxil.dll":  "fda4dde92222ddb8564c3173ce48faa56f7e1c7b46b0b67dada1182ee07a4123",
+                                             "iconengines/qsvgicon.dll":  "6418cb7f188af89fc6876059692d3940377a80bbdb55d70ab907406b46f671d0",
+                                             "imageformats/qgif.dll":  "0ee32e5b48bf1404532842862045c523e0c915f223e34ea900c709e7c72b0b1e",
+                                             "imageformats/qico.dll":  "30b344703bccbf4bf70809cb9b6ce0075b74bdc765d18e539339190b095bb552",
+                                             "imageformats/qjpeg.dll":  "1c3f3996b18b9a6d3f2690ef333843c9195bec2a4eb08f6e68a3b3bc7f097c32",
+                                             "imageformats/qsvg.dll":  "d901931d7f5da8b408f9fcfcfe9e53a4d2247b5fa391fd67ac22a9e9f13c1636",
+                                             "msvcp140.dll":  "03663d9554c85222331cbbec89d4e62eaee582b276a52bbff8bd9f1886cc4a89",
+                                             "msvcp140_1.dll":  "c5beffa79c4c20e0ea4c1296352dc0586395acd3da791e8ee766ea80b407f4b1",
+                                             "msvcp140_2.dll":  "b0eae179399c545d6974c7b251208d744f8fd6b63c9886cb3d27abef1481ee67",
+                                             "msvcp140_atomic_wait.dll":  "388c2c3cd0062ca2e780806030f49d620a1bb06dcc501c938e255f0ee51d047d",
+                                             "platforms/qwindows.dll":  "12577a7c4f2230bbea53f279573d7e3d1a08d631197855481e1e1580f61bb877",
+                                             "qml/QML/qmldir":  "0ba0b60157111b988cc583b73ceb445a2d0c8633179513e284ede7a2794bce70",
+                                             "qml/Qt/labs/folderlistmodel/qmldir":  "a021e22347bac8943e441bca5a4018328b252278dba053501854a92604098bd0",
+                                             "qml/Qt/labs/folderlistmodel/qmlfolderlistmodelplugin.dll":  "c826bfe878b2f840dbd978ea510fbda9079482e076d4d73262802c45e4708fd5",
+                                             "qml/QtQml/Models/modelsplugin.dll":  "0152d46d72902cdae64a5d612ea88c5a4b4ecbc50cccd1b107bca79c40f49217",
+                                             "qml/QtQml/Models/qmldir":  "313cec98e20382271b7627998f3afba3cbb1c69bc05204728406517000db0247",
+                                             "qml/QtQml/qmldir":  "4487f30737a083fa69c5b9d408fc29856908cb50956a0652db50c47b9683a289",
+                                             "qml/QtQml/qmlplugin.dll":  "53ba192916ace1433806bbb3283601bb39228b8c5ba34be6fa82d72d475af497",
+                                             "qml/QtQml/WorkerScript/qmldir":  "7e930397861106a9a5931f5448f76b3e981c0bc0c150a1e7bc6fbe6a049f9ed8",
+                                             "qml/QtQml/WorkerScript/workerscriptplugin.dll":  "a08fe7f3941602c9df04055c3b75df716b6ae98c741a8b9e052b56532ad982ce",
+                                             "qml/QtQuick/Controls/Basic/impl/qmldir":  "89daa248ee0544aa92530173d3e969d4c5b05ac2122d836173cc50d069805cc8",
+                                             "qml/QtQuick/Controls/Basic/impl/qtquickcontrols2basicstyleimplplugin.dll":  "ff62fb5708dd80da649f3524799fc5f3b30317da00bd06a83b6d3c8322949fe9",
+                                             "qml/QtQuick/Controls/Basic/qmldir":  "a1ab2bf547c76966736e7894b90d7cde236384a51fcf64dabc43e5391c81be4e",
+                                             "qml/QtQuick/Controls/Basic/qtquickcontrols2basicstyleplugin.dll":  "77aacba2ed59b401269ad026ddcbdc5436b5f7c8874cb12113a738ecfe5e3a3a",
+                                             "qml/QtQuick/Controls/impl/qmldir":  "f3ebc3b855ee44e22e0bcd3f030a52e29655ae037322d66663eba35ea05d01ea",
+                                             "qml/QtQuick/Controls/impl/qtquickcontrols2implplugin.dll":  "51c7a7270eae364360924d385cc8d22003945d4011b52d9a436fcdcd5d0a861e",
+                                             "qml/QtQuick/Controls/qmldir":  "8404e905753f645286ed7fa68335969106b58b7bd5ceadf89b7bc89dbfa9ba8c",
+                                             "qml/QtQuick/Controls/qtquickcontrols2plugin.dll":  "459fd8258994a19865f5e81ccda1d4a2cd6c0eb51c609bf692c31f3daa157db4",
+                                             "qml/QtQuick/Dialogs/qmldir":  "079af6ad9deb12e4ee6db3e693e954caf25acbbb51052b1a1d93f92e6b10df2b",
+                                             "qml/QtQuick/Dialogs/qtquickdialogsplugin.dll":  "d0280acb6728066c5d62888ff33340228b1775157493aeaf9a837d39bd4f196d",
+                                             "qml/QtQuick/Dialogs/quickimpl/qmldir":  "47efaad4823ea99fc4d2f890822acad912053a0982e421a44eb0f2ccdf80a188",
+                                             "qml/QtQuick/Dialogs/quickimpl/qtquickdialogs2quickimplplugin.dll":  "84fc40687225e175b215c35095fe5cce3bae1c918c8d23f04d95555d8f6acd37",
+                                             "qml/QtQuick/Effects/effectsplugin.dll":  "cba2f1089a2e99d610fefa5bd0b6cd0602fa326abf8fc460ae5504ca1c730b44",
+                                             "qml/QtQuick/Effects/qmldir":  "ac0c9015d65b328279eb9f39ffd189ce79cf4991b4d3be44ce4e9db0a975676c",
+                                             "qml/QtQuick/Layouts/qmldir":  "be7bc0d0defd3037fd4493987ade323210f191bad527255eb32d1df15b1b8edf",
+                                             "qml/QtQuick/Layouts/qquicklayoutsplugin.dll":  "298df7ebb2dde96c7a97619c5e38e7d69eafaec3c4b1f64f029caca2cd4d5909",
+                                             "qml/QtQuick/qmldir":  "137c386f9b2ba49fb3a3417b55096f6f1bd15a794a98613a862b490a6fe4fa79",
+                                             "qml/QtQuick/qtquick2plugin.dll":  "11506e9a11d12fe8957b8f0daf1a00f50e5230ec5a838f19109b08e1e9554e0b",
+                                             "qml/QtQuick/Templates/qmldir":  "1ca5f55cfb61a44c09dda0ce92f7ccc76eaae7464cc9d049bdf726a3c7326d47",
+                                             "qml/QtQuick/Templates/qtquicktemplates2plugin.dll":  "89be9c2dd571418961451d8ec9ead8fbc3e7cd50c2a95c63474da6b7da97395e",
+                                             "qml/QtQuick/Window/qmldir":  "cf518c3574e25f91acaec7ad8831e28c18fccfe15411672ea56809b2eb94077c",
+                                             "qml/QtQuick/Window/quickwindowplugin.dll":  "c6a6c889f24656c53001725245257f1fc068b9bc9a3d6cc905b73f99f3b2fa04",
+                                             "Qt6Core.dll":  "0cc62e841959fb8f6d366ea116c6f6bbc273e30f0ef90d8aa2e4adeb81fd63f8",
+                                             "Qt6Gui.dll":  "ca9f20d9b59d5bc321a87005b926b853ebcd6a2394823e14d3c8b5fc5702fa8c",
+                                             "Qt6LabsFolderListModel.dll":  "55fb45369b529bbf0334d5dbd452349961962cf5b094f14c09060534dc060c25",
+                                             "Qt6Network.dll":  "2c2f65c70989646f06d668883c031f06fac3f8de1f459278c94cc50dfe89988d",
+                                             "Qt6OpenGL.dll":  "85fdcd74cd4a8f6a25a0a4adc7f1e83a1a6e7c17f85b4aec06ad0c80bf827a50",
+                                             "Qt6Qml.dll":  "5a322b9ea0d262dc7f9c88960a2ceb5ad353911c21f52feba2935a4e67f5f6b9",
+                                             "Qt6QmlMeta.dll":  "329ff4a43416da0050118aa3d215a588653b580f270d85ccb6472ac9495e12e5",
+                                             "Qt6QmlModels.dll":  "389367c7afbbb4c5703f97bbc03440370482dd1ce4dc8b80a226c2f0b975c6b2",
+                                             "Qt6QmlWorkerScript.dll":  "a208b780f9f9a6a9bf767ae16f2991e9f9c57c5a8fb7a1043b56e29b694a8a5c",
+                                             "Qt6Quick.dll":  "e20c0c68f756af02fcc8603a3bcf45db1649ce5c3f42d92bddff23b04e661cc0",
+                                             "Qt6QuickControls2.dll":  "531924111c72eca55e3f7ec27f10980c1c12e33242888494489cdeea9b5c0493",
+                                             "Qt6QuickControls2Basic.dll":  "e5e2b2a73573e891f9be6593ea70b9c85550612d8b446410b2dc39c765af075c",
+                                             "Qt6QuickControls2BasicStyleImpl.dll":  "18c5ee438603dcc4bf695c7a499d06748744355c2600945b8cd29e208359c786",
+                                             "Qt6QuickControls2Impl.dll":  "db97d9d8758e0da7abb723b2559bfc4dcc02c9a5c908ffe04620c84bdc12446c",
+                                             "Qt6QuickDialogs2.dll":  "552926012b90096e65fe42b17caac7280168cb60bdd120c1af85dd658881071d",
+                                             "Qt6QuickDialogs2QuickImpl.dll":  "3e8b0b1b0c154da12cfe9b3044c07111776e04add6207f08eec38c994bdd2283",
+                                             "Qt6QuickDialogs2Utils.dll":  "641bfa734311887d7b0dfe295b8f6458c4e496cca0a594deb175a432da70f4ec",
+                                             "Qt6QuickEffects.dll":  "37a870ea3a51e8c140d2c0ea21fafd62b381f381a13a57dc28f0e83fb618ff99",
+                                             "Qt6QuickLayouts.dll":  "010bfdadd5c1c1a58df239095d12346628483b4e1b7c943c2b8d96671a961752",
+                                             "Qt6QuickTemplates2.dll":  "12abebf6cff2d266138aed8596a862770647486265037565eb2b624ac3b87775",
+                                             "Qt6Sql.dll":  "1cc82a24399b904b955465810f89218f485dd8227fbc625a7da36ebcce55c480",
+                                             "Qt6Svg.dll":  "efaf94c5c757a430ec5b89fc209089b14171b5cce945db961c32264f1cc99f80",
+                                             "sqldrivers/qsqlite.dll":  "07f1a8082ebbf088b8c08a83e386eb8b9db3efb79a55e125481ca80a40c4fd2f",
+                                             "vcruntime140.dll":  "0ca4877cc226737af9fda5ad07c0391da3bafd3925896dc5101142b7ce04d3a8",
+                                             "vcruntime140_1.dll":  "1db52abd2939927e0988559326d0623143496622130a2cca393fc84549833e03"
                                          }
                        },
                        {
                            "id":  "pack_r0",
                            "kind":  "raw",
                            "target":  "fmk_r0.bin",
-                           "url":  "https://github.com/tonggiang19g1/fomik-ai-releases/releases/download/v1.0.1/fmk_r0.bin",
-                           "size":  373987458,
-                           "sha256":  "1c7f60a48649c9ec86fc0e108fba4809cd4b8c2b5ebafabed7b0bad9ce0764cd",
+                           "url":  "https://github.com/tonggiang19g1/fomik-ai-releases/releases/download/v1.0.2/fmk_r0.bin",
+                           "size":  377963158,
+                           "extracted_size":  377963158,
+                           "sha256":  "6dd13e404c507ae88dc6aea1afccf456245541af824a6c391c214ac971b9cf1d",
                            "owned_dirs":  [
 
                                           ],
@@ -117,6 +200,7 @@
                            "kind":  "split",
                            "target":  "fmk_r1.bin",
                            "size":  2794867316,
+                           "extracted_size":  2794867316,
                            "sha256":  "f315df1448f5bc8b60f862cbdca0d6eaa7e071a1900346229755da4bf2025ba8",
                            "owned_dirs":  [
 
@@ -127,13 +211,13 @@
                            "parts":  [
                                          {
                                              "name":  "fmk_r1.bin.part01",
-                                             "url":  "https://github.com/tonggiang19g1/fomik-ai-releases/releases/download/v1.0.1/fmk_r1.bin.part01",
+                                             "url":  "https://github.com/tonggiang19g1/fomik-ai-releases/releases/download/v1.0.2/fmk_r1.bin.part01",
                                              "size":  1468006400,
                                              "sha256":  "d689a77316eaa5d21ec099b260abdc9049da6c5080edf8cb4e8e30bda560ef3c"
                                          },
                                          {
                                              "name":  "fmk_r1.bin.part02",
-                                             "url":  "https://github.com/tonggiang19g1/fomik-ai-releases/releases/download/v1.0.1/fmk_r1.bin.part02",
+                                             "url":  "https://github.com/tonggiang19g1/fomik-ai-releases/releases/download/v1.0.2/fmk_r1.bin.part02",
                                              "size":  1326860916,
                                              "sha256":  "cafe4958cd90fa92526bd5ec5abe59735e3b8acc415de58026ff3f4a902ac72b"
                                          }
