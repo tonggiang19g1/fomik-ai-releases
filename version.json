@@ -1,24 +1,24 @@
 {
     "schema":  1,
-    "version":  "1.0.2",
-    "build":  102,
+    "version":  "1.0.3",
+    "build":  103,
     "min_supported_version":  "1.0.0",
     "min_supported_build":  100,
     "mandatory":  false,
-    "released_at":  "2026-12-06T11:48:19Z",
-    "notes_vi":  "• Bổ sung và hiển thị đầy đủ bộ sưu tập Trang điểm\n• Cải thiện giao diện thông tin tài khoản và gói sử dụng\n• Nâng cao độ mượt mà và ổn định khi sử dụng cũng như cập nhật ứng dụng",
-    "notes_en":  "• Restored full display of the Makeup collection\n• Improved account and plan information display\n• General stability improvements for everyday use and app updates",
+    "released_at":  "2026-12-08T03:53:24Z",
+    "notes_vi":  "Gỡ thành phần RAW của bên thứ ba; ảnh RAW vẫn mở bình thường. Dọn dữ liệu đi kèm, tối ưu bảo mật.",
+    "notes_en":  "Removed third-party RAW component; RAW photos still open normally. Cleaned bundled data, security hardening.",
     "launcher_url":  "https://github.com/tonggiang19g1/fomik-ai-releases/releases/latest/download/FomikAI-Setup.exe",
-    "launcher_sha256":  "d1cf665174ca09f37f09dc69561617f64c9da11966f76f005d63e707e2299db8",
+    "launcher_sha256":  "d787cd4b964667d2d12f3d094661343f7dc53795015149dc22beea294c11ad3d",
     "launcher_size":  685568,
     "components":  [
                        {
                            "id":  "app",
                            "kind":  "zip",
-                           "url":  "https://github.com/tonggiang19g1/fomik-ai-releases/releases/download/v1.0.2/fomik-app-1.0.2.zip",
-                           "size":  13601867,
-                           "extracted_size":  14205440,
-                           "sha256":  "58f9df35594d053540141b769e8f69798b3999b04c2b76247fc8ca2f1ce4dff2",
+                           "url":  "https://github.com/tonggiang19g1/fomik-ai-releases/releases/download/v1.0.3/fomik-app-1.0.3.zip",
+                           "size":  13738171,
+                           "extracted_size":  14348288,
+                           "sha256":  "5604d051bf006eff5d1d6cca757790b049a11d4fbe1e027f2122d7cd88a7c473",
                            "complete_key_files":  true,
                            "owned_dirs":  [
 
@@ -29,18 +29,18 @@
                                                "FomikUpdater.exe"
                                            ],
                            "key_files":  {
-                                             "fomik_worker.exe":  "bf69ef02df70b9dc6fdcb0f23e7f2980ace5c1704bbc5e744ac4a0cbbd4b32a9",
-                                             "FomikAI.exe":  "3fce49e42d81fed4580068e200d8304b80e904d5334c705c7251ecf01e38cb99",
-                                             "FomikUpdater.exe":  "b97814c41588b50a13c3db5d3e3dc962a4ba036fa93f39419a00f5b271b13388"
+                                             "fomik_worker.exe":  "d20bc5ea646c7353472c265683bec24d00bbc8b5ba7d22f011f552c01d91b92a",
+                                             "FomikAI.exe":  "b4fd1ef5605e3fb754482c7036ba3ce1d79be6cbc488a7d83d3e43f287167ea7",
+                                             "FomikUpdater.exe":  "a1c4518953d65dabfc130e1becd4f8d0b9486d71ed576a76a7f97f1754990e6d"
                                          }
                        },
                        {
                            "id":  "runtime",
                            "kind":  "zip",
-                           "url":  "https://github.com/tonggiang19g1/fomik-ai-releases/releases/download/v1.0.2/fomik-runtime-1.0.2.zip",
-                           "size":  86370781,
-                           "extracted_size":  141261704,
-                           "sha256":  "3caa8c2134625c30bd5f8dcbacbfece14d1a0b7c07497e963d6964ab845d1979",
+                           "url":  "https://github.com/tonggiang19g1/fomik-ai-releases/releases/download/v1.0.3/fomik-runtime-1.0.3.zip",
+                           "size":  35370475,
+                           "extracted_size":  66486032,
+                           "sha256":  "6a092bced711bb1c2fb4fc8d14672098b8112aa3e90c6400fe6c15076cc438a6",
                            "complete_key_files":  true,
                            "owned_dirs":  [
                                               "runtime"
@@ -51,9 +51,7 @@
                            "key_files":  {
                                              "runtime/dml/DirectML.dll":  "9c9e6d822561c6c41b90e6994b3e8857cf1d66dbfb1e0c4c799c7c89b4e92da1",
                                              "runtime/dml/onnxruntime.dll":  "f5131591edac6b0a8090d0e329040a49319d7a689cb5b465235fbf7030fa8027",
-                                             "runtime/fomik_engine.dll":  "641b75df309be4f79d8e1474c486b3dff7fc5845dfe66dcaa9833ce4103439ed",
-                                             "runtime/libPVGImageCodec.dll":  "d8447d5fbf9c2f5143234df6e95a63727ea3eba68600403e2436cc4228c893f3",
-                                             "runtime/libPVGRaw.dll":  "f99c02570e74f164eaf38972d0732d9e6316337028258c1843ed5c699427ee27",
+                                             "runtime/fomik_engine.dll":  "540cb4d8f83ba5beb7d6e04906b47110b41195238ab25ee8cb5e93dcb7a969f1",
                                              "runtime/mnn_shim.dll":  "e8dabd3eed014cebe2b33935c8015c03a5e3d8c28418dec94eb721bc6a80fc68",
                                              "runtime/onnxruntime.dll":  "dec964ab1ee36cc9b0ae247d13b376627992fc57dec0454354017ab8fd84f1ea",
                                              "runtime/onnxruntime_providers_shared.dll":  "a2b3a50956aa75a9879c8472bc7df4f7a8072bcd2db19a1b7d988e7688f293ef",
@@ -63,7 +61,7 @@
                        {
                            "id":  "qt_base",
                            "kind":  "zip",
-                           "url":  "https://github.com/tonggiang19g1/fomik-ai-releases/releases/download/v1.0.2/fomik-qtbase-1.0.2.zip",
+                           "url":  "https://github.com/tonggiang19g1/fomik-ai-releases/releases/download/v1.0.3/fomik-qtbase-1.0.3.zip",
                            "size":  25743826,
                            "extracted_size":  60716690,
                            "sha256":  "f14c4756b9b65e92092113831cec9227e289fa5943cb71ae2561655ddf2d75ba",
@@ -184,10 +182,10 @@
                            "id":  "pack_r0",
                            "kind":  "raw",
                            "target":  "fmk_r0.bin",
-                           "url":  "https://github.com/tonggiang19g1/fomik-ai-releases/releases/download/v1.0.2/fmk_r0.bin",
-                           "size":  377963158,
-                           "extracted_size":  377963158,
-                           "sha256":  "6dd13e404c507ae88dc6aea1afccf456245541af824a6c391c214ac971b9cf1d",
+                           "url":  "https://github.com/tonggiang19g1/fomik-ai-releases/releases/download/v1.0.3/fmk_r0.bin",
+                           "size":  377758014,
+                           "extracted_size":  377758014,
+                           "sha256":  "d4e692a2ed73343c530e0aeb2b8cd8273d2a4765022c7c9cdf1b02b127cbb684",
                            "owned_dirs":  [
 
                                           ],
@@ -201,7 +199,7 @@
                            "target":  "fmk_r1.bin",
                            "size":  2794867316,
                            "extracted_size":  2794867316,
-                           "sha256":  "f315df1448f5bc8b60f862cbdca0d6eaa7e071a1900346229755da4bf2025ba8",
+                           "sha256":  "7789d7a1c1e4091afd53690ec8dbb429964ef631faa66c819dd4b3083bd4c1d3",
                            "owned_dirs":  [
 
                                           ],
@@ -211,15 +209,15 @@
                            "parts":  [
                                          {
                                              "name":  "fmk_r1.bin.part01",
-                                             "url":  "https://github.com/tonggiang19g1/fomik-ai-releases/releases/download/v1.0.2/fmk_r1.bin.part01",
+                                             "url":  "https://github.com/tonggiang19g1/fomik-ai-releases/releases/download/v1.0.3/fmk_r1.bin.part01",
                                              "size":  1468006400,
-                                             "sha256":  "d689a77316eaa5d21ec099b260abdc9049da6c5080edf8cb4e8e30bda560ef3c"
+                                             "sha256":  "c990981b07ef8990ea3c9fb1ea31798b8df0ba762cbef9d288c5db9901314d17"
                                          },
                                          {
                                              "name":  "fmk_r1.bin.part02",
-                                             "url":  "https://github.com/tonggiang19g1/fomik-ai-releases/releases/download/v1.0.2/fmk_r1.bin.part02",
+                                             "url":  "https://github.com/tonggiang19g1/fomik-ai-releases/releases/download/v1.0.3/fmk_r1.bin.part02",
                                              "size":  1326860916,
-                                             "sha256":  "cafe4958cd90fa92526bd5ec5abe59735e3b8acc415de58026ff3f4a902ac72b"
+                                             "sha256":  "f4bdc6448df7f6619a71bb75b2f4a62ce05506f09bdbfa658df1a71650e26fd9"
                                          }
                                      ]
                        }
