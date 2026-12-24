@@ -1,24 +1,24 @@
 {
     "schema":  1,
-    "version":  "1.0.7",
-    "build":  107,
+    "version":  "1.0.8",
+    "build":  108,
     "min_supported_version":  "1.0.0",
     "min_supported_build":  100,
     "mandatory":  true,
-    "released_at":  "2026-12-21T09:44:15Z",
-    "notes_vi":  "• \"Tách nền AI\" chuẩn hơn: giữ đủ mọi người trong ảnh nhóm, mép tóc sạch; lần đầu bật trên mỗi ảnh cần chờ một lúc để AI tách nền.\n• \"Xóa khuyết điểm\": kiểu \"Sạch\" xóa mụn và nếp nhăn sạch hơn; bật \"Bảo vệ trang điểm\" thì son và kẻ mắt được giữ mà mụn không hiện lại.\n• Cửa sổ \"Xuất ảnh\" có giao diện mới, gọn và dễ nhìn hơn.\n• \"Xóa rạn da\" nay là thanh kéo, chỉnh được mức mạnh nhẹ; chạy được cả ảnh chụp cận bụng.\n• Trang chủ: chọn nhiều dự án (Ctrl, Shift hoặc Ctrl+A) để xóa một lần; ảnh gốc không bị đụng tới.\n• Bản cập nhật không còn cắt ngang khi đang xuất ảnh: xuất xong mới cài.\n• Ứng dụng tự kiểm tra phiên bản mới trong lúc đang mở, không cần tắt mở lại.\n• Thông báo khi lỗi mạng hoặc khi ứng dụng đã cũ dễ hiểu hơn.\n• Sửa một số lỗi, ứng dụng ổn định hơn.",
-    "notes_en":  "• \"AI background removal\" is more accurate: everyone in a group photo is kept and hair edges are clean; the first time on each photo takes a moment while the AI works.\n• Blemish removal: the \"Clean\" style removes acne and wrinkles more thoroughly, and protecting makeup keeps lipstick and eyeliner without bringing acne back.\n• The Export window has a new, cleaner look.\n• Stretch mark removal is now a slider, and it also works on close-up belly photos.\n• Home screen: select several projects (Ctrl, Shift or Ctrl+A) and delete them at once; your original photos are never touched.\n• An update no longer interrupts a running export: it waits until the export is done.\n• The app looks for a new version while it is open, without a restart.\n• Clearer messages for network problems and for an app that is too old.\n• Bug fixes and better stability.",
+    "released_at":  "2026-12-24T13:56:59Z",
+    "notes_vi":  "â€¢ Trinh cap nhat on dinh hon: khi cap nhat bi loi giua chung, ban dang cai cu duoc giu lai, khong bi xoa; lan sau cap nhat lai binh thuong.\nâ€¢ Khi xuat anh ma o dia day, ung dung bao ro \"o dia day\" de ban don bot cho, thay vi bao loi chung chung.\nâ€¢ Bam dup vao thanh keo, vong mau hay muc sang se dua gia tri do ve mac dinh.\nâ€¢ Khi xuat nhieu anh mot luc ma card do hoa gap su co, ung dung tu chuyen sang CPU de xuat tiep, khong dung giua chung.\nâ€¢ Thong bao loi va trang thai hien ro rang, de hieu hon.\nâ€¢ Sua mot so loi, ung dung chay on dinh hon.",
+    "notes_en":  "â€¢ More reliable updater: if an update fails midway, your current installed version is kept and not deleted; the next update works normally.\nâ€¢ When a disk is full during export, the app says \"disk full\" clearly so you can free space, instead of a generic error.\nâ€¢ Double-click a slider, a colour wheel or a brightness control to reset it to its default.\nâ€¢ When exporting many photos at once and the graphics card has a problem, the app falls back to the CPU and keeps exporting instead of stopping.\nâ€¢ Clearer, friendlier error and status messages.\nâ€¢ Bug fixes and better stability.",
     "launcher_url":  "https://github.com/tonggiang19g1/fomik-ai-releases/releases/latest/download/FomikAI-Setup.exe",
-    "launcher_sha256":  "dd83ac6803eeb8551c786b9b2bf6d06b7059250dc402d68d9f17114f47c61b9d",
-    "launcher_size":  743936,
+    "launcher_sha256":  "b4ecfe9af26a161ec2b5caa0ff7d68f0dc9ecd7644804a53e1aeab21f3611873",
+    "launcher_size":  749056,
     "components":  [
                        {
                            "id":  "app",
                            "kind":  "zip",
-                           "url":  "https://github.com/tonggiang19g1/fomik-ai-releases/releases/download/v1.0.7/fomik-app-1.0.7.zip",
-                           "size":  13966492,
-                           "extracted_size":  14585856,
-                           "sha256":  "6700bd9226be0f8b6f500b52ef60fa05ebd74801195b1d08e4c4c650668a589f",
+                           "url":  "https://github.com/tonggiang19g1/fomik-ai-releases/releases/download/v1.0.8/fomik-app-1.0.8.zip",
+                           "size":  14123364,
+                           "extracted_size":  14751744,
+                           "sha256":  "206e1261886252237c84a6ca61a65fb741d53a5c2af5c5a88cdc059e743cdc7c",
                            "complete_key_files":  true,
                            "owned_dirs":  [
 
@@ -29,18 +29,18 @@
                                                "FomikUpdater.exe"
                                            ],
                            "key_files":  {
-                                             "fomik_worker.exe":  "546bdcde70de2f00254af47971201abd3df319b1f87300b3c71457d5915e7921",
-                                             "FomikAI.exe":  "dc95a8ed58ff207af08467990bde0c4313f4741ff1f8ccca561a736d25d73928",
-                                             "FomikUpdater.exe":  "8230857e7ce9e10a75c3836da7bcc6449867b9c734e1c66c25af4c1c8306f296"
+                                             "fomik_worker.exe":  "9ad4d62cc8f70cd62c6e69cb543b370b082c859e493fe3d67d49217745c5ed42",
+                                             "FomikAI.exe":  "4b4c4aa67e030447a38616f1e56a0960eef4982c9970a9a24828f50b82d86fce",
+                                             "FomikUpdater.exe":  "8e2fe6e369bee9cdb13efe20afa79efdf94e4038d4153879993e6f6ed691a1a5"
                                          }
                        },
                        {
                            "id":  "runtime",
                            "kind":  "zip",
-                           "url":  "https://github.com/tonggiang19g1/fomik-ai-releases/releases/download/v1.0.7/fomik-runtime-1.0.7.zip",
-                           "size":  35543903,
-                           "extracted_size":  66665744,
-                           "sha256":  "bf29ae6ba26577b3a1d4f52c59df6f860a6df7be8bdb51625e8408b95aabe8b4",
+                           "url":  "https://github.com/tonggiang19g1/fomik-ai-releases/releases/download/v1.0.8/fomik-runtime-1.0.8.zip",
+                           "size":  35597488,
+                           "extracted_size":  66719504,
+                           "sha256":  "b4282f0be723e01e1713d5f5526e1b8d8911eb2efc453bea4d94e9b063915952",
                            "complete_key_files":  true,
                            "owned_dirs":  [
                                               "runtime"
@@ -51,7 +51,7 @@
                            "key_files":  {
                                              "runtime/dml/DirectML.dll":  "9c9e6d822561c6c41b90e6994b3e8857cf1d66dbfb1e0c4c799c7c89b4e92da1",
                                              "runtime/dml/onnxruntime.dll":  "f5131591edac6b0a8090d0e329040a49319d7a689cb5b465235fbf7030fa8027",
-                                             "runtime/fomik_engine.dll":  "2d7ccf57ce26d170615f730855251ccdfbd2a8406595dcff1d2fbd0ab8ea5a58",
+                                             "runtime/fomik_engine.dll":  "5b56a953a4822d5ef0ce6cfc14ca779380342f218f11115de32e10198bce8bdf",
                                              "runtime/mnn_shim.dll":  "65f15b0074fc44cb37d92a99ef4c39d09f8686838bb271a714324258b4aa3066",
                                              "runtime/onnxruntime.dll":  "dec964ab1ee36cc9b0ae247d13b376627992fc57dec0454354017ab8fd84f1ea",
                                              "runtime/onnxruntime_providers_shared.dll":  "a2b3a50956aa75a9879c8472bc7df4f7a8072bcd2db19a1b7d988e7688f293ef",
@@ -61,7 +61,7 @@
                        {
                            "id":  "qt_base",
                            "kind":  "zip",
-                           "url":  "https://github.com/tonggiang19g1/fomik-ai-releases/releases/download/v1.0.7/fomik-qtbase-1.0.7.zip",
+                           "url":  "https://github.com/tonggiang19g1/fomik-ai-releases/releases/download/v1.0.8/fomik-qtbase-1.0.8.zip",
                            "size":  25743826,
                            "extracted_size":  60716690,
                            "sha256":  "f14c4756b9b65e92092113831cec9227e289fa5943cb71ae2561655ddf2d75ba",
@@ -182,10 +182,10 @@
                            "id":  "pack_r0",
                            "kind":  "raw",
                            "target":  "fmk_r0.bin",
-                           "url":  "https://github.com/tonggiang19g1/fomik-ai-releases/releases/download/v1.0.7/fmk_r0.bin",
+                           "url":  "https://github.com/tonggiang19g1/fomik-ai-releases/releases/download/v1.0.8/fmk_r0.bin",
                            "size":  374177594,
                            "extracted_size":  374177594,
-                           "sha256":  "20c97a2bdc18f6a1de34a59c09b41bc1f08547dcdad9285b06987adc3e146a3a",
+                           "sha256":  "5867f1f4bf675e1ea9ae37cfb4990e5e957b415c0dac859f16d97aa8de1ae5bf",
                            "owned_dirs":  [
 
                                           ],
@@ -209,13 +209,13 @@
                            "parts":  [
                                          {
                                              "name":  "fmk_r1.bin.part01",
-                                             "url":  "https://github.com/tonggiang19g1/fomik-ai-releases/releases/download/v1.0.7/fmk_r1.bin.part01",
+                                             "url":  "https://github.com/tonggiang19g1/fomik-ai-releases/releases/download/v1.0.8/fmk_r1.bin.part01",
                                              "size":  1468006400,
                                              "sha256":  "c990981b07ef8990ea3c9fb1ea31798b8df0ba762cbef9d288c5db9901314d17"
                                          },
                                          {
                                              "name":  "fmk_r1.bin.part02",
-                                             "url":  "https://github.com/tonggiang19g1/fomik-ai-releases/releases/download/v1.0.7/fmk_r1.bin.part02",
+                                             "url":  "https://github.com/tonggiang19g1/fomik-ai-releases/releases/download/v1.0.8/fmk_r1.bin.part02",
                                              "size":  1326860916,
                                              "sha256":  "f4bdc6448df7f6619a71bb75b2f4a62ce05506f09bdbfa658df1a71650e26fd9"
                                          }
