@@ -5,7 +5,7 @@
     "min_supported_version":  "1.0.0",
     "min_supported_build":  100,
     "mandatory":  true,
-    "released_at":  "2026-12-24T13:56:59Z",
+    "released_at":  "2026-12-24T14:02:52Z",
     "notes_vi":  "â€¢ Trinh cap nhat on dinh hon: khi cap nhat bi loi giua chung, ban dang cai cu duoc giu lai, khong bi xoa; lan sau cap nhat lai binh thuong.\nâ€¢ Khi xuat anh ma o dia day, ung dung bao ro \"o dia day\" de ban don bot cho, thay vi bao loi chung chung.\nâ€¢ Bam dup vao thanh keo, vong mau hay muc sang se dua gia tri do ve mac dinh.\nâ€¢ Khi xuat nhieu anh mot luc ma card do hoa gap su co, ung dung tu chuyen sang CPU de xuat tiep, khong dung giua chung.\nâ€¢ Thong bao loi va trang thai hien ro rang, de hieu hon.\nâ€¢ Sua mot so loi, ung dung chay on dinh hon.",
     "notes_en":  "â€¢ More reliable updater: if an update fails midway, your current installed version is kept and not deleted; the next update works normally.\nâ€¢ When a disk is full during export, the app says \"disk full\" clearly so you can free space, instead of a generic error.\nâ€¢ Double-click a slider, a colour wheel or a brightness control to reset it to its default.\nâ€¢ When exporting many photos at once and the graphics card has a problem, the app falls back to the CPU and keeps exporting instead of stopping.\nâ€¢ Clearer, friendlier error and status messages.\nâ€¢ Bug fixes and better stability.",
     "launcher_url":  "https://github.com/tonggiang19g1/fomik-ai-releases/releases/latest/download/FomikAI-Setup.exe",
